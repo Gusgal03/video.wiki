@@ -6,6 +6,8 @@ Para facilidad de comprensión se pondrá el código con sus respectivos comenta
 
 [Codigo3](https://github.com/Gusgal03/video/blob/master/server_ver3.png)
 
-[Codigo4](https://github.com/Gusgal03/video/blob/master/server_ver5.png)
+[Codigo4](https://github.com/Gusgal03/video/blob/master/server_ver4.png)
 
-[Codigo5](https://github.com/Gusgal03/video/blob/master/server_ver6.png)
+[Codigo5](https://github.com/Gusgal03/video/blob/master/server_ver5.png)
+
+[Codigo6](https://github.com/Gusgal03/video/blob/master/server_ver6.png)
