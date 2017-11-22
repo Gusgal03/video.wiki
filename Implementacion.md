@@ -12,13 +12,13 @@ A continuación se mostrarán las funciones utilizadas para la implementación d
 
 # CLIENTE
 A continuación se mostrarán las funciones utilizadas para la implementación del cliente:
-1. imprimirMenu(): void [CLICK HERE]()
-2. imprimirError(char rangoMenor,char rangoMayor,char opcion): bool [CLICK HERE]()
-3. nRegistrosExistentes(int clienteDesc): long [CLICK HERE]()
-4. noExistenRegistros(int clienteDesc,char buffer[128]): bool [CLICK HERE]()
-5. existenRegistros(int clienteDesc,char buffer[128]): bool [CLICK HERE]()
-6. registroVacio(int clienteDesc,char buffer[128]): bool [CLICK HERE]()
-7. ingresar(int clienteDesc,char buffer[128]): void [CLICK HERE]()
-8. borrar(int clienteDesc,char buffer[128]): void [CLICK HERE]()
-9. ver(int clienteDesc,char buffer[128]): void [CLICK HERE]()
-10. buscar(int clienteDesc): void [CLICK HERE]()
+1. imprimirMenu(): void [CLICK HERE](https://github.com/Gusgal03/video/wiki/Cliente:-imprimirMenu)
+2. imprimirError(char rangoMenor,char rangoMayor,char opcion): bool [CLICK HERE](https://github.com/Gusgal03/video/wiki/Cliente:-imprimirError)
+3. nRegistrosExistentes(int clienteDesc): long [CLICK HERE](https://github.com/Gusgal03/video/wiki/Cliente:-nRegistrosExistentes)
+4. noExistenRegistros(int clienteDesc,char buffer[128]): bool [CLICK HERE](https://github.com/Gusgal03/video/wiki/Cliente:-noExistenRegistros)
+5. existenRegistros(int clienteDesc,char buffer[128]): bool [CLICK HERE](https://github.com/Gusgal03/video/wiki/Cliente:-existenRegistros)
+6. registroVacio(int clienteDesc,char buffer[128]): bool [CLICK HERE](https://github.com/Gusgal03/video/wiki/Cliente:-registroVacio)
+7. ingresar(int clienteDesc,char buffer[128]): void [CLICK HERE](https://github.com/Gusgal03/video/wiki/Cliente:-Ingresar)
+8. borrar(int clienteDesc,char buffer[128]): void [CLICK HERE](https://github.com/Gusgal03/video/wiki/Cliente:-Borrar)
+9. ver(int clienteDesc,char buffer[128]): void [CLICK HERE](https://github.com/Gusgal03/video/wiki/Cliente:-Ver)
+10. buscar(int clienteDesc): void [CLICK HERE](https://github.com/Gusgal03/video/wiki/Cliente:-Buscar)
