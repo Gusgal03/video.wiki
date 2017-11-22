@@ -1,5 +1,5 @@
 # SERVIDOR
-A continuación se explicarán las funciones utilizadas para la implementación del servidor:
+A continuación se mostrarán las funciones utilizadas para la implementación del servidor:
 1. generarArchivoAleatorio():void 
 2. nRegistrosExistentes(int clienteDesc):long
 3. noExistenRegistros(int clienteDesc):bool
@@ -11,3 +11,14 @@ A continuación se explicarán las funciones utilizadas para la implementación 
 9. buscar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void
 
 # CLIENTE
+A continuación se mostrarán las funciones utilizadas para la implementación del cliente:
+1. imprimirMenu(): void
+2. imprimirError(char rangoMenor,char rangoMayor,char opcion): bool
+3. nRegistrosExistentes(int clienteDesc): long
+4. noExistenRegistros(int clienteDesc,char buffer[128]): bool
+5. existenRegistros(int clienteDesc,char buffer[128]): bool
+6. registroVacio(int clienteDesc,char buffer[128]): bool
+7. ingresar(int clienteDesc,char buffer[128]): void
+8. borrar(int clienteDesc,char buffer[128]): void
+9. ver(int clienteDesc,char buffer[128]): void
+10. buscar(int clienteDesc): void
