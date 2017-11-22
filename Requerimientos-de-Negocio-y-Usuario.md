@@ -11,5 +11,5 @@
 
 ## **Requerimientos de Usuario**
 
-* Contar con un computador para trabajar.
-* 
+* Contar con uno o varios computador/es para trabajar.
+* Solicitar y contar con todos los datos correspondientes, cuando desee ingresar una mascota.
