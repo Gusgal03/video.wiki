@@ -1,4 +1,4 @@
-**Requerimientos de Negocio**
+## **Requerimientos de Negocio**
 
 
-**Requerimientos de Usuario**
+## **Requerimientos de Usuario**
