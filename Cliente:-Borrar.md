@@ -1,0 +1,1 @@
+Para facilidad de comprensión se pondrá el código con sus respectivos comentarios:
