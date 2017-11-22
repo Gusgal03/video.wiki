@@ -1,4 +1,5 @@
 ## **Requerimientos de Negocio**
+
 * Hacer uso de las funciones: insertar, leer, borrar y buscar registros.
 * Crear un programa servidor, el cuál no mostrará ningún menú ni mensaje alguno. El servidor se limitará a gestionar las operaciones con los clientes y a guardar en un archivo llamado serverDogs.log un log de las operaciones que se estén realizando.
 * Crear un programa cliente, el cuál mostrará un menú con las funciones: insertar, leer, borrar y buscar registros.
@@ -10,3 +11,5 @@
 
 ## **Requerimientos de Usuario**
 
+* Contar con un computador para trabajar.
+* 
