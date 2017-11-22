@@ -1,4 +1,4 @@
-[Codigo](https://github.com/Gusgal03/video/blob/master/server_nRegistrosExistentes.png)
+[Codigo](https://github.com/Gusgal03/video/blob/master/usr/server_nRegistrosExistentes.png)
 
 Esta es una funcion que busca en el archivo dataDogs.dat cuantos archivos existentes hay, guarda este numero y lo envia al cliente y asimismo lo retorna en la funcion, usa las siguientes instancias:
 * apuntadorAArchivoBinario que es un apuntador al archivo dataDogs.dat
