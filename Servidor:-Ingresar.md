@@ -1,1 +1,6 @@
-a
+## [Codigo1](https://github.com/Gusgal03/video/blob/master/server_ingresar1.png)
+## [Codigo2](https://github.com/Gusgal03/video/blob/master/server_ingresar2.png)
+## [Codigo3](https://github.com/Gusgal03/video/blob/master/server_ingresar3.png)
+## [Codigo4](https://github.com/Gusgal03/video/blob/master/server_ingresar4.png)
+## [Codigo5](https://github.com/Gusgal03/video/blob/master/server_ingresar5.png)
+## [Codigo6](https://github.com/Gusgal03/video/blob/master/server_ingresar6.png)
