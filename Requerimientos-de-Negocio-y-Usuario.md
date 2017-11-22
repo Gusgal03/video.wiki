@@ -1,5 +1,5 @@
 ## **Requerimientos de Negocio**
-* Se desarrolla un sistema cliente servidor para una veterninaria que puede funcionar en una red lan o internet.
+* Se desarrolla un sistema cliente servidor para una veterninaria que puede funcionar en una red LAN o internet.
 * La interfaz del cliente es simple y por consola.
 * Hacer uso de las funciones: insertar, leer, borrar y buscar registros.
 * Crear un programa servidor, el cuál no mostrará ningún menú ni mensaje alguno. El servidor se limitará a gestionar las operaciones con los clientes y a guardar en un archivo llamado serverDogs.log un log de las operaciones que se estén realizando.
@@ -15,4 +15,5 @@
 
 * Contar con uno o varios computador/es para trabajar.
 * Solicitar y contar con todos los datos correspondientes, cuando desee ingresar una mascota.
-* Contar con una conección a red (lan o internet) con el servidor
+* Contar con una conección a red (lan o internet) con el servidor.
+* El ingreso a una historia clinica previamente pedida por el usuario.
