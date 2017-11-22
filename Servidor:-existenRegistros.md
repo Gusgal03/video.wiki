@@ -1,4 +1,4 @@
-[Codigo](https://github.com/Gusgal03/video/blob/master/server_existenRegistros.png)
+[Codigo](https://github.com/Gusgal03/video/blob/master/usr/server_existenRegistros.png)
 
 Esta funcion sirve para verificar que por lo menos hay un registro en el archivo dataDogs.dat(TRUE) y por lo tanto se puede hacer una accion de borrado, asimismo se notifica este resultado al cliente. Para ello se usaran las siguientes instancias:
 * returned que es un entero que recibe los resultados de las funciones de manipulacion de archivos y de send para verificar el error
