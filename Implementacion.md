@@ -1,24 +1,24 @@
 # SERVIDOR
 A continuación se mostrarán las funciones utilizadas para la implementación del servidor:
-1. generarArchivoAleatorio():void [click here](https://github.com/Gusgal03/video/wiki/generarArchivoAleatorio)
-2. nRegistrosExistentes(int clienteDesc):long
-3. noExistenRegistros(int clienteDesc):bool
-4. existenRegistros(int clienteDesc): bool
-5. registroVacio(long id,int clienteDesc): bool
-6. ingresar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void
-7. borrar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void
-8. ver(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void
-9. buscar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void
+1. generarArchivoAleatorio():void [CLICK HERE](https://github.com/Gusgal03/video/wiki/generarArchivoAleatorio)
+2. nRegistrosExistentes(int clienteDesc):long [CLICK HERE]()
+3. noExistenRegistros(int clienteDesc):bool [CLICK HERE]()
+4. existenRegistros(int clienteDesc): bool [CLICK HERE]()
+5. registroVacio(long id,int clienteDesc): bool [CLICK HERE]()
+6. ingresar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE]()
+7. borrar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE]()
+8. ver(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE]()
+9. buscar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE]()
 
 # CLIENTE
 A continuación se mostrarán las funciones utilizadas para la implementación del cliente:
-1. imprimirMenu(): void
-2. imprimirError(char rangoMenor,char rangoMayor,char opcion): bool
-3. nRegistrosExistentes(int clienteDesc): long
-4. noExistenRegistros(int clienteDesc,char buffer[128]): bool
-5. existenRegistros(int clienteDesc,char buffer[128]): bool
-6. registroVacio(int clienteDesc,char buffer[128]): bool
-7. ingresar(int clienteDesc,char buffer[128]): void
-8. borrar(int clienteDesc,char buffer[128]): void
-9. ver(int clienteDesc,char buffer[128]): void
-10. buscar(int clienteDesc): void
+1. imprimirMenu(): void [CLICK HERE]()
+2. imprimirError(char rangoMenor,char rangoMayor,char opcion): bool [CLICK HERE]()
+3. nRegistrosExistentes(int clienteDesc): long [CLICK HERE]()
+4. noExistenRegistros(int clienteDesc,char buffer[128]): bool [CLICK HERE]()
+5. existenRegistros(int clienteDesc,char buffer[128]): bool [CLICK HERE]()
+6. registroVacio(int clienteDesc,char buffer[128]): bool [CLICK HERE]()
+7. ingresar(int clienteDesc,char buffer[128]): void [CLICK HERE]()
+8. borrar(int clienteDesc,char buffer[128]): void [CLICK HERE]()
+9. ver(int clienteDesc,char buffer[128]): void [CLICK HERE]()
+10. buscar(int clienteDesc): void [CLICK HERE]()
