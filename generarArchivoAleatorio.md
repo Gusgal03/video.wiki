@@ -11,5 +11,7 @@ Después, se hace un bucle while en el cual se llena la matriz de dimensiones 17
 ## PARTE II-dataDogs.dat:
 
 [Codigo3](https://github.com/Gusgal03/video/blob/master/GenerarArchivoAleatorio3.png)
+
 [Codigo4](https://github.com/Gusgal03/video/blob/master/GenerarArchivoAleatorio4.png)
+
 Se hace un for  10.000.000 veces que crea en cada iteracion una estructura aleatoria, escogiendo con la funcion rand() una posicion de cada una de las tres matrices para crear diferentes combinaciones entre razas, tipos, nombres, sexos, edades y pesos.
