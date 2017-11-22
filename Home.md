@@ -1,1 +1,7 @@
-Welcome to the video wiki!
+* [Introducción](https://github.com/Gusgal03/video/wiki/Introducci%C3%B3n)
+* [Requerimientos de negocio y usuario](https://github.com/Gusgal03/video/wiki/Requerimientos-de-Negocio-y-Usuario)
+* [Diagrama de comunicacion Cliente-Servidor](https://github.com/Gusgal03/video/wiki/Diagrama-de-comunicaci%C3%B3n-Cliente-Servidor)
+* [Diagramas de casos de uso](https://github.com/Gusgal03/video/wiki/Diagramas-de-casos-de-uso)
+* [Diseño]()
+* [Implementación]()
+* [Manual de uso de la aplicación](https://github.com/Gusgal03/video/wiki/Manual-de-uso-de-la-aplicaci%C3%B3n)
