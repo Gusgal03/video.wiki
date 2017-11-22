@@ -1,4 +1,4 @@
-[Codigo](https://github.com/Gusgal03/video/blob/master/server_noExistenRegistros.png)
+[Codigo](https://github.com/Gusgal03/video/blob/master/usr/server_noExistenRegistros.png)
 
 Esta funcion sirve para verificar que en el archivo dataDogs.dat hay por lo menos un registro vacio(TRUE) o no lo hay(FALSE) y notificar al cliente de esto. Para ello se usaran las siguientes instancias:
 * returned que es un entero que guarda el valor retornado por las funciones para manipular ficheros y por las funcion send
