@@ -1,6 +1,6 @@
 # SERVIDOR
 A continuación se mostrarán las funciones utilizadas para la implementación del servidor:
-1. generarArchivoAleatorio():void 
+[1](https://github.com/Gusgal03/video/wiki/generarArchivoAleatorio). generarArchivoAleatorio():void 
 2. nRegistrosExistentes(int clienteDesc):long
 3. noExistenRegistros(int clienteDesc):bool
 4. existenRegistros(int clienteDesc): bool
