@@ -1,3 +1,1 @@
-Parcial 2 Sistemas Operativos
-buena perri
-[Titulo]
+En éste trabajo se mostrará detalladamente el funcionamiento de una aplicación que funciona a partir de un modelo Cliente-Servidor y suple las necesidades de almacenamiento(adición y eliminación), búsqueda y edición con respecto a una base de datos de una veterinaria.
