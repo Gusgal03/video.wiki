@@ -1,6 +1,6 @@
 * [Introducción](https://github.com/Gusgal03/video/wiki/Introducci%C3%B3n)
 * [Requerimientos de negocio y usuario](https://github.com/Gusgal03/video/wiki/Requerimientos-de-Negocio-y-Usuario)
-* [Diagrama de comunicacion Cliente-Servidor](https://github.com/Gusgal03/video/wiki/Diagrama-de-comunicaci%C3%B3n-Cliente-Servidor)
+* [Diagrama de comunicacion Cliente-Servidor](https://github.com/Gusgal03/video/blob/master/Comunicaciones.jpeg)
 * [Diagramas de casos de uso](https://github.com/Gusgal03/video/wiki/Diagramas-de-casos-de-uso)
 * [Diseño](https://github.com/Gusgal03/video/wiki/Dise%C3%B1o)
 * [Implementación](https://github.com/Gusgal03/video/wiki/Implementacion)
