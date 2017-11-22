@@ -2,6 +2,7 @@ Esta funcion sirve para recibir el numero de registros existentes del archivo da
 
 
 long nRegistrosExistentes(int clienteDesc){
+
 		int returned;
 
 		long nRegistrosExistentes=0;
