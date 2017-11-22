@@ -1,4 +1,4 @@
-# PARTE I:
+## PARTE I:
 
 [Codigo](https://github.com/Gusgal03/video/blob/master/GenerarArchivoAleatorio1.png)
 
