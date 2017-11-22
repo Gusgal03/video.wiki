@@ -15,7 +15,5 @@ Se cuentan la cantidad de registros existentes en dataDogs.dat y este dato es en
 
 Cuando una opción es digitada en el cliente, esta es enviada al servidor a fin de iniciar su gestión, la transferencia de procesos se hará mediante la escritura directa de la estructura. La transferencia se hace carácter por carácter.
 A continuacion se muestran diagramas donde se muestran las peticiones que puede hacer cada programa:
-
       *[Cliente](https://github.com/Gusgal03/video/blob/master/client.jpeg)
-
       *[Servidor](https://github.com/Gusgal03/video/blob/master/server.jpeg)
