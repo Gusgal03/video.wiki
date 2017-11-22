@@ -1,4 +1,5 @@
  **Manual de uso**
+
 Consideraciones:
 * AL ejecutar el programa debe de hacerse en un entorno con sistema operativo linux
 * Para ejecutar un cliente es necesario tener una terminal servidor en ejecución 
