@@ -1,14 +1,14 @@
 # SERVIDOR
 A continuación se mostrarán las funciones utilizadas para la implementación del servidor:
 1. generarArchivoAleatorio():void [CLICK HERE](https://github.com/Gusgal03/video/wiki/generarArchivoAleatorio)
-2. nRegistrosExistentes(int clienteDesc):long [CLICK HERE]()
-3. noExistenRegistros(int clienteDesc):bool [CLICK HERE]()
-4. existenRegistros(int clienteDesc): bool [CLICK HERE]()
-5. registroVacio(long id,int clienteDesc): bool [CLICK HERE]()
-6. ingresar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE]()
-7. borrar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE]()
-8. ver(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE]()
-9. buscar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE]()
+2. nRegistrosExistentes(int clienteDesc):long [CLICK HERE](https://github.com/Gusgal03/video/wiki/Servidor:-nRegistrosExistentes)
+3. noExistenRegistros(int clienteDesc):bool [CLICK HERE](https://github.com/Gusgal03/video/wiki/Servidor:-noExistenRegistros)
+4. existenRegistros(int clienteDesc): bool [CLICK HERE](https://github.com/Gusgal03/video/wiki/Servidor:-existenRegistros)
+5. registroVacio(long id,int clienteDesc): bool [CLICK HERE](https://github.com/Gusgal03/video/wiki/Servidor:-registroVacio)
+6. ingresar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE](https://github.com/Gusgal03/video/wiki/Servidor:-Ingresar)
+7. borrar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE](https://github.com/Gusgal03/video/wiki/Servidor:-Borrar)
+8. ver(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE](https://github.com/Gusgal03/video/wiki/Servidor:-Ver)
+9. buscar(int clienteDesc,char buffer[128],struct sockaddr_in socketCliente): void [CLICK HERE](https://github.com/Gusgal03/video/wiki/Servidor:-Buscar)
 
 # CLIENTE
 A continuación se mostrarán las funciones utilizadas para la implementación del cliente:
